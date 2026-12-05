@@ -9,4 +9,4 @@ Some things I've built in my own time:
 - [jake.ie](https://jake.ie): my site ([code](https://github.com/jake-mcdermott/jake.ie))
 - [Right First Time Plumbing](https://www.rightfirsttimeplumbing.com): a site for my dad ([code](https://github.com/jake-mcdermott/right-first-time-plumbing))
 
-[CV](https://jake.ie/cv) · jake@jake.ie
+My CV is at [jake.ie/cv](https://jake.ie/cv), and you can reach me at [jake@jake.ie](mailto:jake@jake.ie).
