@@ -1,26 +1,12 @@
-### Hi, I'm Jake 👋
+Platform engineer in Dublin, currently at Apata. Before that I spent eight years
+on Workday's public cloud team, mostly on Kubernetes, Argo CD and operators
+written in Go.
 
-Senior Platform Engineer in Dublin. I build cloud platforms: Kubernetes, GitOps,
-and the tooling that lets engineering teams ship safely and often.
+Some things I've built in my own time:
 
-- **Now:** Senior Platform Engineer at Apata, building its cloud platform.
-- **Before:** eight years on Workday's Public Cloud team, from graduate to senior
-  engineer. I helped move on-prem infrastructure onto AWS and GCP Kubernetes,
-  replaced Jenkins with GitOps delivery (Argo CD, Tekton), and wrote Kubernetes
-  operators in Go to automate infrastructure and application operations.
+- [Dublin train map](https://jake.ie/trains/): live train positions from the Irish Rail API, with every arrival logged ([code](https://github.com/jake-mcdermott/train-tracker))
+- [Irish Rail punctuality](https://jake.ie/irish-rail-status): the last 30 days of those logs ([code](https://github.com/jake-mcdermott/jake.ie))
+- [jake.ie](https://jake.ie): my site ([code](https://github.com/jake-mcdermott/jake.ie))
+- [Right First Time Plumbing](https://www.rightfirsttimeplumbing.com): a site for a local plumber ([code](https://github.com/jake-mcdermott/right-first-time-plumbing))
 
-#### Things I've built outside work
-
-| Project | What it is |
-| --- | --- |
-| [**jake.ie/trains**](https://jake.ie/trains/) · [code](https://github.com/jake-mcdermott/train-tracker) | A live, tube-style map of Dublin-area trains. Polls the Irish Rail realtime API every 10 seconds and records every arrival in SQLite. TypeScript, Fastify, Vite. |
-| [**Irish Rail status**](https://jake.ie/irish-rail-status) · [code](https://github.com/jake-mcdermott/jake.ie) | 30 days of punctuality, built from the arrivals the map records. Next.js with incremental static regeneration. |
-| [**jake.ie**](https://jake.ie) · [code](https://github.com/jake-mcdermott/jake.ie) | My personal site. Next.js 16, deployed to Fly.io from GitHub Actions. |
-| [**Right First Time Plumbing**](https://www.rightfirsttimeplumbing.com) · [code](https://github.com/jake-mcdermott/right-first-time-plumbing) | A website for a local plumbing business: static Next.js served by Caddy. |
-
-#### Tools I use
-
-Go · TypeScript · Python · Kubernetes · Argo CD · Tekton · AWS · GCP · Docker ·
-GitHub Actions · Fly.io
-
-[jake.ie](https://jake.ie) · [CV](https://jake.ie/cv) · [jake@jake.ie](mailto:jake@jake.ie)
+[CV](https://jake.ie/cv) · jake@jake.ie
