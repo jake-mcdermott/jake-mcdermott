@@ -1,4 +1,4 @@
-Platform engineer in Dublin, currently at Apata. Before that I spent eight years
+Technical lead at Apata in Dublin. Before that I spent eight years
 on Workday's public cloud team, mostly on Kubernetes, Argo CD and operators
 written in Go.
 
